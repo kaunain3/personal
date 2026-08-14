@@ -655,14 +655,19 @@
 
             <h3 class="text-xl font-bold text-white mb-2">MediMate</h3>
             <p class="text-sm text-gray-400 mb-4">
-              AI health chatbot offering preventive wellness advice and
-              preliminary symptom guidance, generating structured,
-              doctor-ready summary reports to improve health literacy.
+              AI health chatbot built on a RAG pipeline with hybrid search
+              (dense + keyword retrieval) and a reranking stage, offering
+              grounded preventive wellness advice and preliminary symptom
+              guidance, and generating structured, doctor-ready summary
+              reports to improve health literacy.
             </p>
 
             <div class="flex flex-wrap gap-2 text-xs mb-5">
               <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
                 AI Chatbot
+              </span>
+              <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
+                RAG
               </span>
               <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
                 Healthcare
@@ -797,6 +802,50 @@
                 rel="noopener"
                 class="text-accent hover:underline transition-all"
                 >Live Demo →</a
+              >
+            </div>
+          </div>
+
+          <!-- Project Card: Sidekick -->
+          <div
+            class="relative group bg-black/30 backdrop-blur-md border border-gray-700 p-6 rounded-2xl transition-all hover:shadow-2xl hover:scale-[1.02] duration-300"
+            data-aos="zoom-in-up"
+            data-aos-delay="500"
+          >
+            <div
+              class="relative overflow-hidden rounded-xl mb-6 h-48 flex items-center justify-center bg-gradient-to-br from-accent/25 to-black/40 border border-gray-800"
+            >
+              <i class="fas fa-robot text-6xl text-accent/80"></i>
+            </div>
+
+            <h3 class="text-xl font-bold text-white mb-2">Sidekick</h3>
+            <p class="text-sm text-gray-400 mb-4">
+              A terminal-based coding agent powered by OpenAI's
+              function-calling API — reads, writes, and searches files,
+              executes shell commands, and runs untrusted Python through an
+              AST-validated, subprocess-sandboxed executor, looping on tool
+              calls until a task is complete.
+            </p>
+
+            <div class="flex flex-wrap gap-2 text-xs mb-5">
+              <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
+                Python
+              </span>
+              <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
+                OpenAI API
+              </span>
+              <span class="bg-accent/10 text-accent px-3 py-1 rounded-full">
+                Agentic AI
+              </span>
+            </div>
+
+            <div class="flex justify-end items-center text-sm font-medium">
+              <a
+                href="https://github.com/kaunain3/sidekick-"
+                target="_blank"
+                rel="noopener"
+                class="text-gray-400 hover:text-white transition-all"
+                >GitHub →</a
               >
             </div>
           </div>
